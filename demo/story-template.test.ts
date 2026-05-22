@@ -22,10 +22,10 @@ describe('StoryTemplate', () => {
 
       const code: string = importHighlighter.code;
       expect(code).to.include(
-        "import '@internetarchive/elements/ia-button/ia-button';",
+        "import '@internetarchive/iaux-elements/ia-button/ia-button';",
       );
       expect(code).to.include(
-        "import { IAButton } from '@internetarchive/elements/ia-button/ia-button';",
+        "import { IAButton } from '@internetarchive/iaux-elements/ia-button/ia-button';",
       );
     });
 
@@ -41,7 +41,7 @@ describe('StoryTemplate', () => {
 
       const code: string = importHighlighter.code;
       expect(code).to.equal(
-        "import '@internetarchive/elements/ia-button/ia-button';",
+        "import '@internetarchive/iaux-elements/ia-button/ia-button';",
       );
     });
 

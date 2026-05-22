@@ -2,22 +2,22 @@
 
 ## Demo
 
-<https://internetarchive.github.io/elements>
+<https://internetarchive.github.io/iaux-elements>
 
 ## Installation
 
 ```zsh
-npm i -S @internetarchive/elements
+npm i -S @internetarchive/iaux-elements
 ```
 
 ## Usage
 
 ```typescript
-import "@internetarchive/elements/ia-button/ia-button";
+import "@internetarchive/iaux-elements/ia-foobar/ia-foobar";
 
 ...
 
-<ia-button @click=() => alert('Clicked!')>Click Me</ia-button>
+<ia-foobar @click=() => alert('Clicked!')>Click Me</ia-foobar>
 ```
 
 ## Build Dependencies
@@ -102,7 +102,7 @@ npm run dev
    3. This will also create a `git` tag
 2. Push the tag that was created in the `npm version` step
 3. Publish prerelease to npm:
-   1. Go to the [Element release page](https://github.com/internetarchive/elements/releases)
+   1. Go to the [Element release page](https://github.com/internetarchive/iaux-elements/releases)
    2. Tap `Draft a new release` button
    3. Select the tag you created
    4. Tap `Generate release notes`
@@ -116,7 +116,7 @@ npm run dev
    1. Run `npm version [major | minor | patch]`
    2. `git push && git push --tags`
 3. Publish release to npm:
-   1. Go to the [Element release page](https://github.com/internetarchive/elements/releases)
+   1. Go to the [Element release page](https://github.com/internetarchive/iaux-elements/releases)
    2. Tap `Draft a new release` button
    3. Select the tag you created
    4. Tap `Generate release notes`
