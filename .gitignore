@@ -16,3 +16,9 @@ dist
 coverage
 __screenshots__
 ghpages
+
+# Claude Code — per-user local settings (a shared settings.json may be committed)
+.claude/settings.local.json
+
+# Playwright MCP scratch directory (snapshots, console logs, screenshots)
+.playwright-mcp/
