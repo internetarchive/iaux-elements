@@ -240,8 +240,8 @@ export class StoryTemplate extends LitElement {
 
   private get modulePath(): string {
     return this.labs
-      ? `@internetarchive/elements/labs/${this.elementTag}/${this.elementTag}`
-      : `@internetarchive/elements/${this.elementTag}/${this.elementTag}`;
+      ? `@internetarchive/iaux-elements/labs/${this.elementTag}/${this.elementTag}`
+      : `@internetarchive/iaux-elements/${this.elementTag}/${this.elementTag}`;
   }
 
   /* Toggles visibility of section depending on whether inputs have been slotted in */
